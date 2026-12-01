@@ -12,6 +12,8 @@
 # =====================================================================
 
 # 2026-12-01 urgent add — CyberAv3ngers ICS ops (Unit 42) [src: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/]
+185.82.73.164
+# 2026-12-01 urgent add — CyberAv3ngers ICS ops (Unit 42) [src: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/]
 185.82.73.161
 # 2026-12-01 urgent add — VPN exit used to plant PHP webshell (SANS ISC) [src: https://isc.sans.edu/diary/rss/33556]
 54.38.58.236
@@ -238,6 +240,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
