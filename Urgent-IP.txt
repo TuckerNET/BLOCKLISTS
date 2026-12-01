@@ -12,6 +12,27 @@
 # =====================================================================
 
 # 2026-12-01 urgent add — CyberAv3ngers ICS ops (Unit 42) [src: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/]
+185.82.73.162
+185.82.73.170
+185.82.73.171
+185.82.73.175
+175.110.121.39
+175.110.121.41
+175.110.121.42
+175.110.121.107
+175.110.121.108
+88.80.150.199
+88.80.150.200
+88.80.150.202
+141.11.164.153
+185.225.17.225
+193.187.148.113
+194.5.212.153
+135.136.1.133
+5.252.179.25
+# 2026-12-01 urgent add — Fake GTA6Cloud stealer (CSN) C2 :7777 [src: https://cybersecuritynews.com/hackers-trick-gta-vi-players/]
+192.30.240.26
+# 2026-12-01 urgent add — CyberAv3ngers ICS ops (Unit 42) [src: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/]
 185.82.73.168
 # 2026-12-01 urgent add — CyberAv3ngers ICS ops (Unit 42) [src: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/]
 185.82.73.167
@@ -246,6 +267,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
