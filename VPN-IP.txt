@@ -1,7 +1,7 @@
 # VPN failed-login IP block list (24hr-VPN) - AUTO-GENERATED, do not hand-edit.
 # Source: 24hr-VPN@dc911sd.org daily 24HR-VPN.txt (IPs with 5+ failed SSL VPN logins/24h).
 # Retention: 90 days since last seen, escalating to 180 then 365 on repeat appearance.
-# Rebuilt: 2026-12-01 03:17  -  8516 active IP.
+# Rebuilt: 2026-12-02 03:17  -  8501 active IP.
 
 # 2026-12-01 03:17  -  20 IP(s)
 23.234.72.97
@@ -8674,21 +8674,6 @@
 155.2.191.232
 185.73.218.216
 
-# 2026-09-02 03:17  -  17 IP(s)
-23.168.216.251
-23.234.75.64
-23.234.76.44
-23.234.76.74
-23.234.90.243
-23.234.98.41
-23.234.111.249
-23.234.112.93
-23.234.113.123
-23.234.116.214
+# 2026-09-02 03:17  -  2 IP(s)
 50.114.179.18
-68.235.46.221
-85.203.54.88
-103.81.231.71
-141.133.124.220
-146.70.171.124
 212.43.153.154
