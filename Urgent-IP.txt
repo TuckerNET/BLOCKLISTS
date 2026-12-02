@@ -11,6 +11,12 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-02 urgent add — FlyLegit botnet C2 (port 2220) [src: https://cybersecuritynews.com/flylegit-malware/]
+165.22.247.105
+167.86.99.169
+# 2026-12-02 urgent add — PavokwiLoader/HVNC payload delivery [src: https://cybersecuritynews.com/pavokwiloader-malware/]
+104.238.140.55
+
 # 2026-12-01 urgent add — CyberAv3ngers ICS ops (Unit 42) [src: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/]
 185.82.73.162
 185.82.73.170
@@ -267,6 +273,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
