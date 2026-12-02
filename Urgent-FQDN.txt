@@ -11,6 +11,19 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-02 urgent add — PavokwiLoader HVNC C2 [src: https://cybersecuritynews.com/pavokwiloader-malware/]
+hegweagfvwqga.com
+fgsdgeasbhjasg.com
+haladgfwdgagasfa.com
+lenaogfkalgklagl.com
+meloafgagagbmsd.com
+meynonewluslowtop.com
+ksgksgagsadgwesgoasdgbpkm.com
+belmenloradingo.com
+belmenloradingonew.com
+diftepetlixpa.org
+www.dsaudit.co.th
+
 # 2026-12-01 urgent add — Hugging Face model stealer script host (CSN), likely compromised WP site [src: https://cybersecuritynews.com/malware-in-hugging-face-ai-models/]
 technoarteng.com
 
@@ -552,6 +565,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
