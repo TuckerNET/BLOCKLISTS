@@ -11,6 +11,8 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-03 urgent add — GTA6Cloud stealer lure site [src: https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/]
+gta6cloudplay.com
 # 2026-12-03 urgent add — GTA6Cloud stealer distribution [src: https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/]
 dordola.com
 # 2026-12-03 urgent add — GTA6Cloud stealer distribution [src: https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/]
@@ -572,6 +574,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
