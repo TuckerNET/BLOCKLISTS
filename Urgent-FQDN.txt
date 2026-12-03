@@ -12,6 +12,8 @@
 # =====================================================================
 
 # 2026-12-03 urgent add — GTA6Cloud stealer distribution [src: https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/]
+dordola.com
+# 2026-12-03 urgent add — GTA6Cloud stealer distribution [src: https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/]
 zmodrelay.com
 # 2026-12-03 urgent add — GTA6Cloud stealer distribution [src: https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/]
 cyberleakgta6.net
@@ -570,6 +572,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
