@@ -1,9 +1,9 @@
-# Heartbeat 2026-12-03 11:30 UTC - 0 new indicator(s); list unchanged.
+# Heartbeat 2026-12-04 11:30 UTC - 0 new indicator(s); list unchanged.
 # CISA / MS-ISAC domain block list - AUTO-GENERATED, do not hand-edit.
 # Sources: cti-lists 30-day feed + forwarded MS-ISAC CSVs. Retention: 90 days since last seen.
-# Rebuilt: 2026-12-03 03:15  -  9394 active domain.
+# Rebuilt: 2026-12-04 03:15  -  9394 active domain.
 
-# 2026-12-03 03:15  -  3620 domain(s)
+# 2026-12-04 03:15  -  3620 domain(s)
 00yo0m32.zalfa.store
 0122.cbdoilsquared.com
 02.zidoragroup.com
