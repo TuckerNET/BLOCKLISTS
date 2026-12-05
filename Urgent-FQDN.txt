@@ -11,6 +11,18 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-05 urgent add — Domain - N-able 4EverAble2Shell - tunnel receiving host details [src: https://cybersecuritynews.com/4everable2shell-flaw/]
+theta-perceived-lists-improve.trycloudflare.com
+# 2026-12-05 urgent add — Domain - PhantomScan C2 domain [src: https://cybersecuritynews.com/phantomscan-malware/]
+hip.dhfjrbackup.com
+# 2026-12-05 urgent add — Domain - Patchwork BADNEWS C2 [src: https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/]
+secscience.org
+graypark.org
+techmomentum.org
+wtechnote.org
+pksecure.org
+paksecure.org
+
 # 2026-12-03 urgent add — ClickFix fake CAPTCHA, Windows C2 (RtkAudioService) [src: https://cybersecuritynews.com/fake-captcha-checks/]
 build.ultranetqwm.cc
 # 2026-12-03 urgent add — ClickFix fake CAPTCHA, Windows PowerShell stage [src: https://cybersecuritynews.com/fake-captcha-checks/]
@@ -580,6 +592,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
