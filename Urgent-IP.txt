@@ -11,6 +11,40 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-05 urgent add — IP - N-able 4EverAble2Shell - attempt source/callback [src: https://cybersecuritynews.com/4everable2shell-flaw/]
+179.60.149.202
+154.3.40.34
+177.4.12.11
+170.253.57.63
+103.194.186.182
+103.212.99.190
+42.121.163.216
+54.179.200.122
+43.199.84.61
+43.198.203.175
+136.110.82.38
+45.33.72.6
+171.246.128.180
+194.165.16.156
+159.89.174.76
+188.253.12.143
+146.70.149.35
+64.81.30.215
+192.253.225.168
+192.25.102.186
+104.234.0.139
+91.205.230.140
+43.157.60.110
+# 2026-12-05 urgent add — IP - PhantomScan C2 (443) [src: https://cybersecuritynews.com/phantomscan-malware/]
+141.164.52.40
+# 2026-12-05 urgent add — IP - Patchwork BADNEWS C2 origin [src: https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/]
+162.216.241.163
+103.215.74.70
+103.168.66.36
+162.252.173.88
+82.29.132.122
+5.252.177.229
+
 # 2026-12-03 urgent add — Huntress M365 device-code phishing (FREAKHOSTING LTD) [src: https://www.huntress.com/blog/device-code-phishing-m365-registrations]
 92.62.251.249
 37.252.11.196
@@ -283,6 +317,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
