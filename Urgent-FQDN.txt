@@ -11,6 +11,9 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-06 urgent add — FQDN: ClickFix fake-Docker lure domain (Huntress); block the full host only, not workers.dev
+docker.com-secure-sandbox-for-ai-agent.workers.dev
+
 # 2026-12-05 urgent add — Domain - N-able 4EverAble2Shell - tunnel receiving host details [src: https://cybersecuritynews.com/4everable2shell-flaw/]
 theta-perceived-lists-improve.trycloudflare.com
 # 2026-12-05 urgent add — Domain - PhantomScan C2 domain [src: https://cybersecuritynews.com/phantomscan-malware/]
@@ -592,6 +595,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
