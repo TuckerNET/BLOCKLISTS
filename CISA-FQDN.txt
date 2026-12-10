@@ -1,8 +1,9 @@
+# Heartbeat 2026-12-10 11:30 UTC - 0 new indicator(s); list unchanged.
 # CISA / MS-ISAC domain block list - AUTO-GENERATED, do not hand-edit.
 # Sources: cti-lists 30-day feed + forwarded MS-ISAC CSVs. Retention: 90 days since last seen.
-# Rebuilt: 2026-12-09 03:15  -  9635 active domain.
+# Rebuilt: 2026-12-10 03:15  -  9635 active domain.
 
-# 2026-12-09 03:15  -  3581 domain(s)
+# 2026-12-10 03:15  -  3581 domain(s)
 00yo0m32.zalfa.store
 0546c902.skybroadband.com
 0611proklyod.com
