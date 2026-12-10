@@ -11,6 +11,9 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-10 urgent add — IP - .NET IIS exploitation activity (new campaign) - attack source
+45.86.68.64
+
 # 2026-12-05 urgent add — IP - N-able 4EverAble2Shell - attempt source/callback [src: https://cybersecuritynews.com/4everable2shell-flaw/]
 179.60.149.202
 154.3.40.34
@@ -317,6 +320,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
