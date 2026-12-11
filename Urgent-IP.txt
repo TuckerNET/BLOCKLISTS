@@ -12,6 +12,8 @@
 # =====================================================================
 
 # 2026-12-11 urgent add — IP - Adlumin alert, VirusTotal confirms malicious host - attack source
+199.165.159.177
+# 2026-12-11 urgent add — IP - Adlumin alert, VirusTotal confirms malicious host - attack source
 138.68.82.23
 167.99.181.249
 
@@ -324,6 +326,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
