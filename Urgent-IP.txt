@@ -11,6 +11,10 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-11 urgent add — IP - Adlumin alert, VirusTotal confirms malicious host - attack source
+138.68.82.23
+167.99.181.249
+
 # 2026-12-10 urgent add — IP - .NET IIS exploitation activity (new campaign) - attack source
 45.86.68.64
 
@@ -320,6 +324,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
