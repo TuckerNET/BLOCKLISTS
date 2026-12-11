@@ -28,6 +28,8 @@ security tooling.
 | `Ads-FQDN.txt`   | Domain | Curated ads, tracking and malicious-domain blocklist (HaGeZi Pro + TIF, allowlist-filtered); rebuilt daily. |
 | `ABUSE-INTEL-IP.txt`   | IP     | Self-aging threat-intel indicators from abuse.ch (ThreatFox/Feodo); 30-day rotation from last sighting, re-listing for another 30 then escalating 90/180/365 days for repeat offenders; rebuilt daily. |
 | `ABUSE-INTEL-FQDN.txt` | Domain | Self-aging threat-intel indicators from abuse.ch (ThreatFox/Feodo); 30-day rotation from last sighting, re-listing for another 30 then escalating 90/180/365 days for repeat offenders; rebuilt daily. |
+| `NemesIIS-IOC-IP.txt`   | IP     | Indicators for the NemesIIS (CVE-2026-142748) ASP.NET / IIS exploitation campaign: exploitation sources, stagers, payload hosts and C2, compiled from public vendor reporting. Includes clearly labelled lower-confidence sections (investigation context, exploit scanners). |
+| `NemesIIS-IOC-FQDN.txt` | Domain | Domains and exact hostnames for the NemesIIS (CVE-2026-142748) campaign: payload hosts, C2 / relay endpoints and tunnels. Shared parent services are not listed. |
 
 ## Usage
 
