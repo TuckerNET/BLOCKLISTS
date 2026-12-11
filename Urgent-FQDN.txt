@@ -11,6 +11,14 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-11 urgent add — FQDN - NemesIIS CVE-2026-142748 IOCs - Field Effect advisory [src: https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748]
+179.43.175.22.nip.io
+td-pool-01.f1push-eino.workers.dev
+gulf.moneroocean.stream
+888317.xyz
+kaquanhao.oss-cn-hongkong.aliyuncs.com
+c05.45-39-198-18.sslip.io
+
 # 2026-12-06 urgent add — FQDN: ClickFix fake-Docker lure domain (Huntress); block the full host only, not workers.dev
 docker.com-secure-sandbox-for-ai-agent.workers.dev
 
@@ -595,6 +603,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
