@@ -8,7 +8,8 @@
 #
 #  Compiled 2026-12-11, updated 2026-12-12, from public vendor reporting
 #  (Field Effect, Bitdefender, Sophos X-Ops, Cisco Talos, Rapid7, Huntress,
-#  Arctic Wolf, Darktrace, NOC.org, Guardz, Elastic Security Labs) plus
+#  Arctic Wolf, Darktrace, NOC.org, Guardz, Elastic Security Labs,
+#  Acronis TRU, Blackpoint Cyber, Symantec) plus
 #  in-environment detections.
 #  Shared / legitimate infrastructure seen in those reports (cloud
 #  metadata, CDN and cloud-provider addresses, researcher hosts) is
@@ -256,3 +257,35 @@
 # --- Update 2026-12-12: Field Effect follow-up (https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved)
 #     (its Tor-exit exploit sources are already on TOR-IP.txt and are not repeated here)
 146.19.49.222
+
+# --- Update 2026-12-12: Rapid7 IOC correction (67.220.7.79 -> 67.220.72.79), also Blackpoint Cyber
+67.220.72.79
+# --- Update 2026-12-12: Bitdefender IOC CSV (https://github.com/bitdefender/malware-ioc/blob/master/2026_12-nemesiis-iocs.csv)
+132.243.166.7
+87.118.88.159
+# --- Update 2026-12-12: Acronis TRU (https://www.acronis.com/en/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/)
+45.3.54.103
+65.111.26.133
+179.43.140.215
+79.133.42.141
+5.253.57.10
+172.245.80.44
+144.31.6.10
+38.76.210.37
+# --- Update 2026-12-12: Symantec (https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities)
+89.180.86.231
+107.189.10.95
+194.180.176.72
+195.178.110.48
+# --- Update 2026-12-12: Blackpoint Cyber exploitation sources (https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/)
+#     (its DigitalOcean-hosted sources are intentionally excluded)
+23.95.230.28
+23.154.136.177
+23.157.88.31
+38.91.106.5
+38.99.82.151
+38.114.123.5
+180.102.245.171
+211.167.32.172
+211.167.49.80
+216.36.117.81

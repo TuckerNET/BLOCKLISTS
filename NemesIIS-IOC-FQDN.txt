@@ -8,7 +8,7 @@
 #
 #  Compiled 2026-12-11, updated 2026-12-12, from public vendor reporting
 #  (Field Effect, Sophos X-Ops, Cisco Talos, Darktrace, Elastic Security
-#  Labs). Exact hostnames only: shared parent services (workers.dev,
+#  Labs, Bitdefender, Acronis TRU). Exact hostnames only: shared parent services (workers.dev,
 #  sslip.io, nip.io, lhr.life, pinggy-free.link, dpdns.org, eu.org,
 #  aliyuncs.com, myqcloud.com, myfilebase.com, trycloudflare.com,
 #  b-cdn.net, dnslog.cn), abused legit file-share / webhook sites and
@@ -71,3 +71,6 @@ www.intranetntplc.com
 # --- Update 2026-12-12: Elastic Security Labs (https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis)
 docushare.b-cdn.net
 xmr-eu1.nanopool.org
+# --- Update 2026-12-12: attacker-created object storage buckets (exact hosts only, not aliyuncs.com)
+exoticamart.oss-ap-southeast-1.aliyuncs.com
+greedycat.oss-cn-hongkong.aliyuncs.com
