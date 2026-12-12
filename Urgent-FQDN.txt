@@ -41,6 +41,20 @@ ab5fa5cf6b3037.app.lhr.life
 etyoz-23-234-91-217.run.pinggy-free.link
 # --- Darktrace investigation context (vendor advises validating before blocking)
 proxy2.plexmex1bcd.tech
+# --- Update 2026-12-12: Sophos X-Ops IOC CSV expansion (https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv)
+c2.64.89.161.7.sslip.io
+94.183.156.20.sslip.io
+devcloud.omikai.com
+downlsrv.com
+einsteineducationecosystem.com
+fusioneconomynow.com
+hsstandup.com
+hxbdoor.one
+tapfuse.io
+www.ipabus.com
+support.globalmining-services.top
+sss.9gvjj3.dnslog.cn
+www.intranetntplc.com
 
 # 2026-12-06 urgent add — FQDN: ClickFix fake-Docker lure domain (Huntress); block the full host only, not workers.dev
 docker.com-secure-sandbox-for-ai-agent.workers.dev
