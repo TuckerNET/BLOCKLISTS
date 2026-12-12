@@ -55,6 +55,12 @@ www.ipabus.com
 support.globalmining-services.top
 sss.9gvjj3.dnslog.cn
 www.intranetntplc.com
+# --- Update 2026-12-12: exact hostnames on shared CDN / cloud storage / mining pool (block the full host only, not the parent) [Sophos X-Ops, Elastic Security Labs]
+docushare.b-cdn.net
+xchat-cdn.oss-accelerate.aliyuncs.com
+twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com
+near-copper-alligator.myfilebase.com
+xmr-eu1.nanopool.org
 
 # 2026-12-06 urgent add — FQDN: ClickFix fake-Docker lure domain (Huntress); block the full host only, not workers.dev
 docker.com-secure-sandbox-for-ai-agent.workers.dev
