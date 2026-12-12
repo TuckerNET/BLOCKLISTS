@@ -278,7 +278,7 @@
 194.180.176.72
 195.178.110.48
 # --- Update 2026-12-12: Blackpoint Cyber exploitation sources (https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/)
-#     (its DigitalOcean-hosted sources are intentionally excluded)
+#     (its DigitalOcean-hosted sources are in the rented-cloud section below)
 23.95.230.28
 23.154.136.177
 23.157.88.31
@@ -289,3 +289,23 @@
 211.167.32.172
 211.167.49.80
 216.36.117.81
+# --- Update 2026-12-12: RENTED CLOUD / VPS IPs - review and age out
+#     These are rented servers (DigitalOcean, Google Cloud, OVH) that providers
+#     re-assign to new customers, so they age fast and can later belong to
+#     legitimate users. Lower confidence than the sections above: review
+#     periodically and remove once stale (suggest after ~30 days).
+# Blackpoint Cyber exploitation sources (DigitalOcean)
+64.227.158.5
+134.209.196.5
+134.209.214.41
+137.184.195.44
+138.197.154.169
+159.65.90.60
+162.243.114.228
+178.62.196.82
+178.128.46.165
+# Symantec scanning source (Google Cloud)
+35.200.233.226
+# Acronis TRU netsvc.exe :443 connections (OVH; may be a mining pool or proxy)
+141.95.72.59
+15.235.234.199
