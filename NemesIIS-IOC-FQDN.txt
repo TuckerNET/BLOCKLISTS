@@ -6,11 +6,13 @@
 #  the wild from December 2026: payload hosts, C2 / relay endpoints,
 #  tunnels and mining pools.
 #
-#  Compiled 2026-12-11 from public vendor reporting (Field Effect,
-#  Sophos X-Ops, Cisco Talos, Darktrace). Exact hostnames only: shared
-#  parent services (workers.dev, sslip.io, nip.io, lhr.life,
-#  pinggy-free.link, dpdns.org, eu.org, aliyuncs.com) and abused legit
-#  file-share / webhook sites are intentionally NOT listed.
+#  Compiled 2026-12-11, updated 2026-12-12, from public vendor reporting
+#  (Field Effect, Sophos X-Ops, Cisco Talos, Darktrace, Elastic Security
+#  Labs). Exact hostnames only: shared parent services (workers.dev,
+#  sslip.io, nip.io, lhr.life, pinggy-free.link, dpdns.org, eu.org,
+#  aliyuncs.com, myqcloud.com, myfilebase.com, trycloudflare.com,
+#  b-cdn.net, dnslog.cn), abused legit file-share / webhook sites and
+#  likely-compromised legitimate websites are intentionally NOT listed.
 #
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
@@ -46,3 +48,26 @@ etyoz-23-234-91-217.run.pinggy-free.link
 
 # --- Darktrace investigation context (vendor advises validating before blocking)
 proxy2.plexmex1bcd.tech
+
+# --- Update 2026-12-12: Sophos X-Ops IOC CSV expansion (https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv)
+c2.64.89.161.7.sslip.io
+94.183.156.20.sslip.io
+devcloud.omikai.com
+downlsrv.com
+einsteineducationecosystem.com
+fusioneconomynow.com
+hsstandup.com
+hxbdoor.one
+tapfuse.io
+www.ipabus.com
+support.globalmining-services.top
+near-copper-alligator.myfilebase.com
+twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com
+xchat-cdn.oss-accelerate.aliyuncs.com
+webcast-lou-operating-fellowship.trycloudflare.com
+sss.9gvjj3.dnslog.cn
+www.intranetntplc.com
+
+# --- Update 2026-12-12: Elastic Security Labs (https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis)
+docushare.b-cdn.net
+xmr-eu1.nanopool.org
