@@ -244,6 +244,9 @@
 # --- Update 2026-12-12: Field Effect follow-up (https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved)
 146.19.49.222
 
+# 2026-12-12 urgent add — IP - SOC HIT
+199.165.159.25
+
 # 2026-12-12 urgent add — IP - Adlumin alert
 147.182.149.75
 
