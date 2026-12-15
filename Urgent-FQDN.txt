@@ -11,6 +11,25 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-15 urgent add — Domain| Hostile Harbor landing page (Huntress) [src: https://www.huntress.com/blog/hostile-harbor-phishing-kit]
+yjmssdxcsi.jacobsncompany.com
+gqitipysyn.xavofflence.com
+pvfzfufzek.plandekl.pl
+thdferjgfq.zimageeditor.com
+1cb1532c.doc-expired.pages.dev
+shelngroup.com
+grupocapp.com
+fenimoraxu.com
+samoaworshipcentre.shop
+knjigovodstvo-actormm.com
+kvmfindr.xyz
+# 2026-12-15 urgent add — Domain| Sanctioned Cryptomus fallback payment domain (cybersecuritynews) [src: https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/]
+tavrion.org
+# 2026-12-15 urgent add — Domain| Sanctioned Cryptomus-linked payment domain (cybersecuritynews)
+noctapay.com
+# 2026-12-15 urgent add — Domain| Cryptomus replacement storefront (cybersecuritynews)
+heleket.com
+
 # 2026-12-11 urgent add — FQDN - NemesIIS CVE-2026-142748 (ASP.NET / IIS RCE) IOCs - all NemesIIS indicators in this one section; mirrors NemesIIS-IOC-FQDN.txt [src: https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748]
 # --- Field Effect advisory (https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748)
 179.43.175.22.nip.io
@@ -646,6 +665,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
