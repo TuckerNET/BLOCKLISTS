@@ -11,6 +11,18 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-15 urgent add — IP| Hostile Harbor phishing kit main server until mid-Nov (Huntress) [src: https://www.huntress.com/blog/hostile-harbor-phishing-kit]
+159.198.75.197
+203.161.62.196
+104.207.65.209
+209.74.64.63
+199.192.16.96
+203.161.52.116
+203.161.44.206
+128.254.195.93
+# 2026-12-15 urgent add — IP| Sanctioned Cryptomus payment-domain host (cybersecuritynews)
+70.34.245.42
+
 # 2026-12-13 urgent add — NemesIIS payload host/beacon (Unit 42, Huntress) [src: https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/]
 198.211.104.54
 
@@ -565,6 +577,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
