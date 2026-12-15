@@ -11,6 +11,16 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-15 urgent add — Found in tampered Mailbird installer, use unconfirmed (Mailbird, via Cybersecurity News) [src: https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/]
+addwfdf.jkiuy.shop
+# 2026-12-15 urgent add — Look-alike domain serving Popup Maker payload (Wordfence, via BleepingComputer) [src: https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/]
+wpopupmakerr.com
+# 2026-12-15 urgent add — Second-stage host, HTML-attachment M365 phish (SANS ISC) [src: https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/]
+file-share-detail.web.app
+# 2026-12-15 urgent add — NemesIIS miner infrastructure (Datadog) [src: https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/]
+ssl.aaaaaaaa.cyou
+# 2026-12-15 urgent add — NemesIIS XMRig mining pool (HarfangLab) [src: https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/]
+c05.143-246-58-21.sslip.io
 # 2026-12-15 urgent add — Domain| Hostile Harbor landing page (Huntress) [src: https://www.huntress.com/blog/hostile-harbor-phishing-kit]
 yjmssdxcsi.jacobsncompany.com
 gqitipysyn.xavofflence.com
@@ -665,6 +675,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
