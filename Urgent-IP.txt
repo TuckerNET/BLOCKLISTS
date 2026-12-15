@@ -11,6 +11,29 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-15 urgent add — Aurora ransomware: source of VPN logins (Huntress) [src: https://www.huntress.com/blog/aurora-ransomware]
+144.172.86.184
+136.0.213.165
+# 2026-12-15 urgent add — FortiManager CVE-2026-147577 exploit source (Fortinet FG-IR-26-290, via CSA) [src: https://labs.cloudsecurityalliance.org/research/csa-research-note-fortimanager-cve-2026-147577-20261214-csa/]
+166.88.100.226
+96.126.191.254
+107.149.105.246
+13.193.195.208
+58.151.88.135
+# 2026-12-15 urgent add — NemesIIS / Sorry ransomware exploit source; was on CISA-IP yesterday but has dropped off (Unit 42, Lupovis) [src: https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/]
+168.144.137.247
+143.198.171.155
+64.225.113.131
+95.214.181.14
+103.213.248.178
+# 2026-12-15 urgent add — NemesIIS public honeypot case, ports 8181 and 1999 (Lupovis) [src: https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/]
+43.240.222.129
+144.31.6.10
+51.146.240.30
+113.20.3.196
+52.128.242.90
+89.180.86.231
+216.118.252.34
 # 2026-12-15 urgent add — IP| Hostile Harbor phishing kit main server until mid-Nov (Huntress) [src: https://www.huntress.com/blog/hostile-harbor-phishing-kit]
 159.198.75.197
 203.161.62.196
@@ -577,6 +600,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
