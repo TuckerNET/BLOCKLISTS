@@ -11,6 +11,30 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-16 urgent add — vCenter CVE-2026-123903 attack: the one attacker IP published (Hive Pro) [src: https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/]
+23.95.245.183
+# 2026-12-16 urgent add — TerminalFix intrusion: address noted beside externalfavicons in the attacker's session log, not in the formal IOC table  [src: https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion]
+45.86.231.4
+# 2026-12-16 urgent add — NemesIIS exploit source, header-based command attempts Dec 10 and 14 (Field Effect) [src: https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html]
+198.46.87.192
+162.243.23.150
+156.246.93.111
+118.193.77.16
+# 2026-12-16 urgent add — Open VSX malicious extensions: C2 at time of investigation (Unit 42) [src: https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/]
+91.108.240.156
+107.189.16.215
+107.189.27.46
+107.189.27.233
+193.57.9.17
+193.57.9.155
+216.126.231.122
+# 2026-12-16 urgent add — Fake GitHub repo / ClickFix stealer: loader backend (SafeDep, via Cybersecurity News) [src: https://cybersecuritynews.com/171-fake-github-repositories/]
+93.152.211.32
+# 2026-12-16 urgent add — ARTEX attack tool: exposed operator backup, port 8000 (NorForge, via Cybersecurity News) [src: https://cybersecuritynews.com/exposed-122gb-artex-backup/]
+108.181.48.111
+217.217.97.179
+64.44.205.186
+
 # 2026-12-15 urgent add — Aurora ransomware: source of VPN logins (Huntress) [src: https://www.huntress.com/blog/aurora-ransomware]
 144.172.86.184
 136.0.213.165
@@ -600,6 +624,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
