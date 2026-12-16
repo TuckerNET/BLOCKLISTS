@@ -1,54 +1,9 @@
+# Heartbeat 2026-12-16 11:30 UTC - 0 new indicator(s); list unchanged.
 # CISA / MS-ISAC domain block list - AUTO-GENERATED, do not hand-edit.
 # Sources: cti-lists 30-day feed + forwarded MS-ISAC CSVs. Retention: 90 days since last seen.
-# Rebuilt: 2026-12-15 03:15  -  10456 active domain.
+# Rebuilt: 2026-12-16 03:15  -  10456 active domain.
 
-# IPs Domains and URLs of Interest 2026-12-6 to 2026-12-12 - TLP AMBER  -  45 domain(s)
-1152671226file.services
-accounts.nihargala.org
-ad0bedoc.bond
-agement.online
-alibitaibalt.us
-amccorona.screenconnect.com
-baisyaakov2.screenconnect.com
-b-jhe5.ad0bedoc.bond
-cgxy8.cfd
-check.jxawe.vu
-daydrnasonry.com
-decljicmieve.icu
-device.criticalnoticesandupdates.com
-enn.speedlineimports.com
-evetr12oisjab.icu
-expandi.amplify.app
-fabricius.sbs
-firstfloordesk.screenconnect.com
-forms.gle
-fubernations.com
-gdfytuyi.io
-goddlyventures.screenconnect.com
-investnow.vu
-keczi.vu
-lupulinbrewinq.com
-metronot.sbs
-my-files-card-invite.com
-noisy-silence-049d.natasha-brickner.workers.dev
-ocmarketplace.com
-party.happyinviteprorsvp.com
-playtlka.com
-qbankgroup.screenconnect.com
-romani.ind.br
-rsvpinviteee.reunioninvitation.com
-rtyo.isulopiutes.com
-secureddocument004-b-m9s7.w-xkmttb.workers.dev
-secureddocument004-cqj5.w-xkmttb.workers.dev
-sharefilevite.sbs
-sil0malnbln.sbs
-theatrenerds.screenconnect.com
-uhu61b15.s3.amazonaws.com
-um2.us
-viafile.click
-yooz507.limoodata.com
-
-# 2026-12-15 03:15  -  4644 domain(s)
+# 2026-12-16 03:15  -  4644 domain(s)
 00yo0m32.zalfa.store
 0546c902.skybroadband.com
 0611proklyod.com
@@ -4693,6 +4648,52 @@ zv.aromattoto.org
 zvacnemrrluposfmwgp4bqvb34ipoorgh7yyqoozu6gcmh5z32wjgsad.onion
 zx.barakuda78.org
 zzkuntai.net
+
+# IPs Domains and URLs of Interest 2026-12-6 to 2026-12-12 - TLP AMBER  -  45 domain(s)
+1152671226file.services
+accounts.nihargala.org
+ad0bedoc.bond
+agement.online
+alibitaibalt.us
+amccorona.screenconnect.com
+baisyaakov2.screenconnect.com
+b-jhe5.ad0bedoc.bond
+cgxy8.cfd
+check.jxawe.vu
+daydrnasonry.com
+decljicmieve.icu
+device.criticalnoticesandupdates.com
+enn.speedlineimports.com
+evetr12oisjab.icu
+expandi.amplify.app
+fabricius.sbs
+firstfloordesk.screenconnect.com
+forms.gle
+fubernations.com
+gdfytuyi.io
+goddlyventures.screenconnect.com
+investnow.vu
+keczi.vu
+lupulinbrewinq.com
+metronot.sbs
+my-files-card-invite.com
+noisy-silence-049d.natasha-brickner.workers.dev
+ocmarketplace.com
+party.happyinviteprorsvp.com
+playtlka.com
+qbankgroup.screenconnect.com
+romani.ind.br
+rsvpinviteee.reunioninvitation.com
+rtyo.isulopiutes.com
+secureddocument004-b-m9s7.w-xkmttb.workers.dev
+secureddocument004-cqj5.w-xkmttb.workers.dev
+sharefilevite.sbs
+sil0malnbln.sbs
+theatrenerds.screenconnect.com
+uhu61b15.s3.amazonaws.com
+um2.us
+viafile.click
+yooz507.limoodata.com
 
 # 2026-12-14 03:15  -  32 domain(s)
 adobe.cafesafarpazh.com
