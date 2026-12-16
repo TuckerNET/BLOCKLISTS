@@ -11,6 +11,27 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-16 urgent add — TerminalFix fake Cloudflare check: delivery panel (Huntress) [src: https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion]
+cloudredirect.online
+externalfavicons.online
+# 2026-12-16 urgent add — NemesIIS Autohunt worm: payload host (ESET, via Beazley Security) [src: https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html]
+i.zhzy999.net
+x.trustx.cc
+c05.118-193-77-16.sslip.io
+gupdateonline.com
+# 2026-12-16 urgent add — Open VSX malicious extensions: payload host (Unit 42) [src: https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/]
+vault88x.secure-efficient2.su
+# 2026-12-16 urgent add — Fake GitHub repo / ClickFix stealer: loader backend (SafeDep, via Cybersecurity News) [src: https://cybersecuritynews.com/171-fake-github-repositories/]
+simpol.info
+tefhvibe.com
+voltolse.com
+# 2026-12-16 urgent add — ARTEX attack tool storefront (NorForge, via Cybersecurity News) [src: https://cybersecuritynews.com/exposed-122gb-artex-backup/]
+panel.daruonmarket.com
+# 2026-12-16 urgent add — Possible ARTEX storefront (NorForge, via Cybersecurity News) [src: https://cybersecuritynews.com/google-chrome-159-security-update/]
+panel.effulgentgoods.shop
+panel.iouuhkcc.com
+api.chavejverificacao.com
+
 # 2026-12-15 urgent add — Found in tampered Mailbird installer, use unconfirmed (Mailbird, via Cybersecurity News) [src: https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/]
 addwfdf.jkiuy.shop
 # 2026-12-15 urgent add — Look-alike domain serving Popup Maker payload (Wordfence, via BleepingComputer) [src: https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/]
@@ -675,6 +696,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
