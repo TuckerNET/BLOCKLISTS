@@ -11,6 +11,9 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-19 urgent add — Mooncrack LiteLLM/AI gateway attacker (cybersecuritynews) [src: https://cybersecuritynews.com/ai-gateways/]
+192.255.229.92
+
 # 2026-12-16 urgent add — vCenter CVE-2026-123903 attack: the one attacker IP published (Hive Pro) [src: https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/]
 23.95.245.183
 # 2026-12-16 urgent add — TerminalFix intrusion: address noted beside externalfavicons in the attacker's session log, not in the formal IOC table  [src: https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion]
@@ -624,6 +627,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
