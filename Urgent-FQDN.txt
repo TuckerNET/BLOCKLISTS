@@ -11,6 +11,24 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-19 urgent add — Lorem Ipsum Loader failover C2 (Huntress) [src: https://www.huntress.com/blog/inside-lorem-ipsum-loader]
+fetchcatimages.online
+greenpark-lake.com
+# 2026-12-19 urgent add — RandApp lure domain (cybersecuritynews) [src: https://cybersecuritynews.com/fake-atlantic-council-meetings/]
+atlanticcouncil.co
+meet.atlanticcouncil.co
+meet.atlanticcouncil.live
+cbsnews.date
+politicrand.org
+apoliticsurvey.com
+bpoliticsurvey.com
+cpoliticsurvey.com
+dpoliticsurvey.com
+apoliticrand.org
+bpoliticrand.org
+cpoliticrand.org
+dpoliticrand.org
+
 # 2026-12-16 urgent add — TerminalFix fake Cloudflare check: delivery panel (Huntress) [src: https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion]
 cloudredirect.online
 externalfavicons.online
@@ -696,6 +714,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
