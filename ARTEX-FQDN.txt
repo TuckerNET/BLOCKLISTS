@@ -1,4 +1,4 @@
-# Heartbeat 2026-12-20 06:13 UTC - 0 new indicator(s); list unchanged.
+# Heartbeat 2026-12-20 06:17 UTC - 0 new indicator(s); list unchanged.
 # =====================================================================
 #  ARTEX  -  FQDN INDICATORS
 # ---------------------------------------------------------------------
@@ -12,7 +12,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-20 06:13 UTC; 23 active indicators.
+# Generated 2026-12-20 06:17 UTC; 23 active indicators.
 
 # ARTEX - Eye Security [src: https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/]  (6)
 artex.lol
