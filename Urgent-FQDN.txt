@@ -11,6 +11,29 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed) — Eye Security: Eye Security: ARTEX intrusion of unnamed Dutch/European e-com [src: https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/]
+artex.lol
+staging.artex.lol
+artex.noog2infra.site
+artex.ok7777.eu.cc
+artex.tokena2b.top
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, high) — CrowdStrike: South Korea Finance (Unattributed/TAG-217) ; FBI FLASH-20261113-001 [src: https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/]
+xcai.pro
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, high) — SentinelOne: ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra piv [src: https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/]
+direct.xcai.pro
+fofoapi.com
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed) — NYDFS alert: NYDFS ARTEX industry alert (2026-11-21) [src: https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI]
+euploading.com
+roomsranked.com
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed) — NVISO Labs: FOG0003 ZQAgent backdoor via ARTEX (NVISO) [src: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/]
+bloonspace.com
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, high) — Dosu incident report: Dosu Production Intrusion [src: https://dosu.dev/security/incident-2026-11-02]
+fldubai.com
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed) — JFrog: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - [src: https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/]
+vip.aipro.love
+# 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed) — arcticwolf.com: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrus [src: https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/]
+dnslog.cn
+
 # 2026-12-19 urgent add — Lorem Ipsum Loader failover C2 (Huntress) [src: https://www.huntress.com/blog/inside-lorem-ipsum-loader]
 fetchcatimages.online
 greenpark-lake.com
