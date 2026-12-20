@@ -1,4 +1,3 @@
-# Heartbeat 2026-12-20 06:13 UTC - 0 new indicator(s); list unchanged.
 # =====================================================================
 #  ARTEX  -  IP INDICATORS
 # ---------------------------------------------------------------------
@@ -12,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-20 06:13 UTC; 234 active indicators.
+# Generated 2026-12-20 06:17 UTC; 235 active indicators.
 
 # ARTEX - FBI FLASH-20261113-001 [src: https://www.ic3.gov/PSA/2026/PSA261205]  (102)
 23.227.197.229
@@ -149,6 +148,18 @@
 192.236.172.197
 198.44.123.66
 204.44.66.81
+# ARTEX - NYDFS alert [src: https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI]  (11)
+13.206.0.162
+43.173.160.193
+43.228.157.90
+45.95.42.53
+45.138.12.0/24
+45.148.10.95
+91.224.92.49
+93.123.109.117
+104.207.73.202
+185.218.86.26
+185.218.86.27
 # ARTEX - Datadog Security Labs [src: https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/]  (10)
 45.145.228.25
 82.158.88.233
@@ -160,17 +171,6 @@
 154.36.136.197
 154.64.252.77
 169.128.55.214
-# ARTEX - NYDFS alert [src: https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI]  (10)
-13.206.0.162
-43.173.160.193
-43.228.157.90
-45.95.42.53
-45.148.10.95
-91.224.92.49
-93.123.109.117
-104.207.73.202
-185.218.86.26
-185.218.86.27
 # ARTEX - CrowdStrike [src: https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/]  (9)
 23.158.220.98
 23.248.249.90
