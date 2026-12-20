@@ -1,0 +1,49 @@
+# =====================================================================
+#  ARTEX  -  FQDN INDICATORS
+# ---------------------------------------------------------------------
+#  Indicators tied to ARTEX, the open-source multi-agent LLM pen-test
+#  framework that threat actors run as an autonomous attack platform.
+#  Source: CipherCortex artex-iocs feed (https://github.com/CipherCortex/artex-iocs),
+#  confidence CONFIRMED and HIGH only. Console hosts found only by
+#  Shodan/Censys scans are not listed; shared services (tunnels, paste
+#  and webhook sites, code hosting, VPN egress) are never listed whole.
+#  Self-aging: listed while the feed lists it, then 30 days after it was
+#  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
+#  Lines beginning with '#' are comments and are not enforced.
+# =====================================================================
+# Generated 2026-12-20 06:11 UTC; 23 active indicators.
+
+# ARTEX - Eye Security [src: https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/]  (6)
+artex.lol
+artex.noog2infra.site
+artex.ok7777.eu.cc
+artex.tokena2b.top
+artxdiag20261106artx.3vd1og.dnslog.cn
+staging.artex.lol
+# ARTEX - CrowdStrike [src: https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/]  (3)
+nginxmysql.com
+sqlserver-sqlite.com
+www.ddduuuppp.com
+# ARTEX - SentinelOne [src: https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/]  (3)
+direct.xcai.pro
+fofoapi.com
+u6ud2s.dnslog.cn
+# ARTEX - Dosu incident report [src: https://dosu.dev/security/incident-2026-11-02]  (2)
+fldubai.com
+plains-roof-anybody-seasons.trycloudflare.com
+# ARTEX - JFrog [src: https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/]  (2)
+cldbase.us-west-1.rumble.cloud
+vip.aipro.love
+# ARTEX - NYDFS alert [src: https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI]  (2)
+euploading.com
+roomsranked.com
+# ARTEX - CrowdStrike [src: https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/]  (1)
+xcai.pro
+# ARTEX - cypho.io [src: https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild]  (1)
+t4u64s.dnslog.cn
+# ARTEX - norforge.com [src: https://norforge.com/blog/camouflaged-artex]  (1)
+panel.daruonmarket.com
+# ARTEX - NVISO Labs [src: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/]  (1)
+bloonspace.com
+# ARTEX - Zafran [src: https://www.zafran.io/resources/ai-agents-breached-federal-agencies]  (1)
+138.68.41.165.sslip.io
