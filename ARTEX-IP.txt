@@ -1,4 +1,4 @@
-# Heartbeat 2026-12-20 12:00 UTC - 0 new indicator(s); list unchanged.
+# Heartbeat 2026-12-21 12:00 UTC - 0 new indicator(s); list unchanged.
 # =====================================================================
 #  ARTEX  -  IP INDICATORS
 # ---------------------------------------------------------------------
@@ -12,7 +12,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-20 12:00 UTC; 235 active indicators.
+# Generated 2026-12-21 12:00 UTC; 235 active indicators.
 
 # ARTEX - FBI FLASH-20261113-001 [src: https://www.ic3.gov/PSA/2026/PSA261205]  (102)
 23.227.197.229
