@@ -11,6 +11,16 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-22 urgent add — manual add
+bestphphosting.com
+images.bestphphosting.com
+986665.xyz
+td-gw-01.f1push-eino.workers.dev
+plexmex1bcd.tech
+i.jiancai008.com
+site.jiancai008.com
+ftp.jiancai008.com
+x.tustx.cc
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 setup-code.com
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
