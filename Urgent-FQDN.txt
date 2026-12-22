@@ -12,6 +12,8 @@
 # =====================================================================
 
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
+ollama.eu.com
+# 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 nodejs-setup.com
 
 # 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed) — Eye Security: Eye Security: ARTEX intrusion of unnamed Dutch/European e-com [src: https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/]
@@ -740,6 +742,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
