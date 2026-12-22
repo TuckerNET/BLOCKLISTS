@@ -12,6 +12,8 @@
 # =====================================================================
 
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
+code-installer.com
+# 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 code-setup.com
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 codex-console.com
@@ -764,6 +766,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
