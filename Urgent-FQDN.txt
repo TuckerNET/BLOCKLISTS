@@ -12,6 +12,8 @@
 # =====================================================================
 
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
+clawd-setup.com
+# 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 chocolatey.co.com
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 ollama.co.com
@@ -748,6 +750,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
