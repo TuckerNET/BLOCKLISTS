@@ -11,6 +11,10 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-22 urgent add — manual add
+216.173.65.53
+167.150.100.93
+
 # 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed) — NYDFS alert: NYDFS ARTEX industry alert (2026-11-21); TC DATACENTER LIMITED, HK, AS218785 [src: https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI]
 45.138.12.0/24
 # 2026-12-19 urgent add — ARTEX (CipherCortex artex-iocs, confirmed/high) — FBI FLASH-20261113-001: FBI PSA I-120526-PSA: SI-enabled attacks (ARTE [src: https://www.ic3.gov/PSA/2026/PSA261205]
