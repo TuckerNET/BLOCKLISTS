@@ -12,6 +12,8 @@
 # =====================================================================
 
 # 2026-12-22 urgent add — InstallFix payload and C2 domain (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
+mile9376.com
+# 2026-12-22 urgent add — InstallFix payload and C2 domain (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 flicknr4.com
 # 2026-12-22 urgent add — InstallFix fake install or redirect page (Push Security) [src: https://cybersecuritynews.com/installfix-campaign/]
 claubecode.co.com
@@ -778,6 +780,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
