@@ -11,6 +11,29 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-23 urgent add — Demon Cookies Microsoft 365 phishing (ZeroBEC) - control panel and sign-in source [src: https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html]
+94.154.32.198
+94.154.32.108
+31.57.219.136
+217.217.97.251
+37.120.247.238
+31.57.38.101
+104.239.66.6
+# 2026-12-23 urgent add — Game download site malware (Censys) - operator server [src: https://cybersecuritynews.com/game-download-sites/]
+48.102.161.144
+188.137.246.156
+45.91.202.47
+89.105.213.118
+# 2026-12-23 urgent add — Storm-3429, Ivanti cloud ITSM credential abuse (Ivanti list) - first time in this brief [src: https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html]
+43.135.107.74
+43.135.107.146
+43.132.131.52
+43.132.192.10
+43.132.193.105
+43.135.87.132
+43.154.207.124
+43.159.193.195
+
 # 2026-12-22 urgent add — manual add
 216.173.65.53
 167.150.100.93
@@ -824,6 +847,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
