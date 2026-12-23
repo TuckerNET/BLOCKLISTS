@@ -11,6 +11,23 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-23 urgent add — Demon Cookies Microsoft 365 phishing (ZeroBEC) - fake sign-in page [src: https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html]
+98oiukjq.f1maimigp.com
+av.f1maimigp.com
+noacss.pk
+idxaccesauthenskjdf23409872314.dpdns.org
+authuserdjry7832365971j2ycloud365.com
+viewmylogs.vip
+dem0npanelauth754u5gt87f8yh4u5.dpdns.org
+viewmylogs.top
+# 2026-12-23 urgent add — Bank phone-scam infrastructure (The Hacker News) [src: https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html]
+sip.refund.ac
+# 2026-12-23 urgent add — Game download site malware (Censys) - operator server hostname [src: https://cybersecuritynews.com/game-download-sites/]
+pentest2.play2go.cloud
+mops.to
+# 2026-12-23 urgent add — ValleyRAT / ManageEngine setup package host (LevelBlue) - exact host only, workers.dev is a legitimate service [src: https://cybersecuritynews.com/valleyrat-hackers/]
+snowy-water-ccfe.adityawankhedkar.workers.dev
+
 # 2026-12-22 urgent add — manual add
 bestphphosting.com
 images.bestphphosting.com
@@ -796,6 +813,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
