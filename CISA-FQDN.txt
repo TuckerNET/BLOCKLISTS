@@ -1,8 +1,8 @@
 # CISA / MS-ISAC domain block list - AUTO-GENERATED, do not hand-edit.
 # Sources: cti-lists 30-day feed + forwarded MS-ISAC CSVs. Retention: 90 days since last seen.
-# Rebuilt: 2026-12-22 03:15  -  10029 active domain.
+# Rebuilt: 2026-12-23 03:15  -  9963 active domain.
 
-# 2026-12-22 03:15  -  4364 domain(s)
+# 2026-12-23 03:15  -  4364 domain(s)
 00yo0m32.zalfa.store
 0611proklyod.com
 0899gsml.fwdtheatre.org
@@ -4367,6 +4367,12 @@ zv.aromattoto.org
 zvacnemrrluposfmwgp4bqvb34ipoorgh7yyqoozu6gcmh5z32wjgsad.onion
 zx.barakuda78.org
 zzkuntai.net
+
+# manual-2026-12-22  -  4 domain(s)
+888317.xyz
+986665.xyz
+plexmex1bcd.tech
+td-gw-01.f1push-eino.workers.dev
 
 # 2026-12-21 03:15  -  306 domain(s)
 0546c902.skybroadband.com
@@ -9996,79 +10002,9 @@ zn28.top
 zrd6omm630kx5p7.top
 zyzac.com
 
-# IPs Domains and URLs of Interest 2026-09-13 to 2026-09-19 - TLP AMBER (1)  -  72 domain(s)
-25ri63vmyfcj.gcomprousqueue.com
-949willpower.galenor.de
-account-k8m4ojndn.berimazinjaeconomics.cyou
-accounts.anyname.vu
-accounts.bmppsbb.icu
-accounts.classico.vu
-accounts.closingsecure-portal.com
-accounts.dirtycage.icu
-accounts.glamorousdays.vu
-accounts.itprojects.icu
-accounts.onelegal.cc
-agentinstall.fleetdeck.io
+# IPs Domains and URLs of Interest 2026-09-13 to 2026-09-19 - TLP AMBER (1)  -  2 domain(s)
 asbsconstruction.net
-bidd1nginvitation.foxrock.it.com
-bigsundoc.online
-bit.ly
-celebrationinvite.click
-check.juepz.vu
-checkinvite.com
-chi99ma-dpn2iqill8fm.edgeone.dev
-clicks.sagebariatric.com
-demographic844.beaconicrest.vu
-duc-authentication.com
-e02d39.ormlne-vencarimandorcorporateservicenroun.org
-eahmq.urbanviewcommunications.com
-entry.ormlne-vencarimandorcorporateservicenroun.org
-envelopinviter.xyz
-eventspotter.icu
-eyvand.icu
-fillersinc.cc
-finderslookingup.com
-frivvites.com
-h4pyt3iz4eark7cavt6xz5igau0alqzb.lambda-url.us-east-1.on.aws
-hpruklzzktd.vu
-ibxznj.ventures-partners.com
-identalspa1.screenconnect.com
-ilr.fto.mybluehost.me
-ju.natuuya.com
-juepz.vu
-junesshine.co
-jutab.com
-kenxa.vu
-lcojcf.ventures-partners.com
-macivilgroup.screenconnect.com
-microworkstation.com
-mixslauphantom.com
-nershalom.screenconnect.com
-networkingtech.screenconnect.com
-paystub-kb2x.w-116ewi.workers.dev
-playaudiorecordingg.aurorfield.cc
-praxisioak.click
-reconcilable216.approvepok.com
-remittance-pdf-hpng.w-rhrwdv.workers.dev
-retrofit-films-portal-a0zq.w-26lkxb.workers.dev
-reviewdocumentonline.com
-screenf.faceless.host
-soundsprop.pw
-stonevillenc.org
-stratsays.com
-vamelo.click
-ventures-partners.com
-viewandaccept.info
-viewshared-files-2026.s3.us-east-1.amazonaws.com
-wa.me
-wwmebidding.icu
-www.conceptspretty.property
-www.stonevillenc.org
-xteby.click
-xubit.vu
-zoomadobe.info
 zv.blumenw.net
-zx.mbezulia.com.ve
 
 # 2026-09-14 03:15  -  1 domain(s)
 cryptomeshforge5.lol
