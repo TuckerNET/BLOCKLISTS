@@ -1,4 +1,3 @@
-# Heartbeat 2026-12-24 12:00 UTC - 0 new indicator(s); list unchanged.
 # =====================================================================
 #  ARTEX  -  IP INDICATORS
 # ---------------------------------------------------------------------
@@ -12,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-24 12:00 UTC; 248 active indicators.
+# Generated 2026-12-25 12:00 UTC; 249 active indicators.
 
 # ARTEX - FBI FLASH-20261113-001 [src: https://www.ic3.gov/PSA/2026/PSA261205]  (102)
 23.227.197.229
@@ -200,6 +199,13 @@
 114.132.157.121
 144.24.21.191
 183.206.17.252
+# ARTEX - Cisco Talos IOCs [src: https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt]  (6)
+15.235.160.67
+102.220.162.119
+104.207.150.173
+130.94.42.156
+186.244.215.55
+211.154.22.69
 # ARTEX - SentinelOne [src: https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/]  (6)
 118.107.47.11
 130.94.31.86
@@ -213,12 +219,6 @@
 80.82.65.22
 154.12.32.118
 213.199.49.235
-# ARTEX - Cisco Talos IOCs [src: https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt]  (5)
-15.235.160.67
-102.220.162.119
-104.207.150.173
-130.94.42.156
-211.154.22.69
 # ARTEX - cypho.io [src: https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild]  (5)
 27.19.200.219
 45.155.69.220
