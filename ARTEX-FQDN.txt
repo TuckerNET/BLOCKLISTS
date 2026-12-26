@@ -1,4 +1,3 @@
-# Heartbeat 2026-12-25 12:00 UTC - 0 new indicator(s); list unchanged.
 # =====================================================================
 #  ARTEX  -  FQDN INDICATORS
 # ---------------------------------------------------------------------
@@ -12,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-25 12:00 UTC; 23 active indicators.
+# Generated 2026-12-26 12:00 UTC; 24 active indicators.
 
 # ARTEX - Eye Security [src: https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/]  (6)
 artex.lol
@@ -46,5 +45,7 @@ t4u64s.dnslog.cn
 panel.daruonmarket.com
 # ARTEX - NVISO Labs [src: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/]  (1)
 bloonspace.com
+# ARTEX - SOCRadar [src: https://socradar.io/wp-content/uploads/2026/12/artex-agents-us-government-networks.pdf]  (1)
+us.1024proxy.io:3000
 # ARTEX - Zafran [src: https://www.zafran.io/resources/ai-agents-breached-federal-agencies]  (1)
 138.68.41.165.sslip.io
