@@ -11,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-25 12:00 UTC; 249 active indicators.
+# Generated 2026-12-26 12:00 UTC; 253 active indicators.
 
 # ARTEX - FBI FLASH-20261113-001 [src: https://www.ic3.gov/PSA/2026/PSA261205]  (102)
 23.227.197.229
@@ -253,6 +253,10 @@
 144.172.64.60
 144.172.64.99
 144.172.64.128
+# ARTEX - Marco Pedrinazzi (inthecyber.com) [src: https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-9-how-artex-fell-into-my-trap-and-exposed-two-campaigns-b00c022d0313]  (3)
+68.235.46.198
+138.199.43.73
+146.70.165.100
 # ARTEX - Microsoft Threat Intelligence [src: https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/]  (3)
 187.15.88.186
 187.15.89.186
@@ -296,5 +300,7 @@
 37.122.150.15
 # ARTEX - Previdian [src: https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/]  (1)
 193.32.148.31
+# ARTEX - ReversingLabs [src: https://www.reversinglabs.com/blog/threat-researchers-notebook-nukerat]  (1)
+151.247.210.210
 # ARTEX - Zafran [src: https://www.zafran.io/resources/ai-agents-breached-federal-agencies]  (1)
 138.68.41.165
