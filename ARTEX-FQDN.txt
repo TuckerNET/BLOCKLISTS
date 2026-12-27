@@ -11,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-26 12:00 UTC; 24 active indicators.
+# Generated 2026-12-27 12:00 UTC; 26 active indicators.
 
 # ARTEX - Eye Security [src: https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/]  (6)
 artex.lol
@@ -31,6 +31,9 @@ u6ud2s.dnslog.cn
 # ARTEX - Dosu incident report [src: https://dosu.dev/security/incident-2026-11-02]  (2)
 fldubai.com
 plains-roof-anybody-seasons.trycloudflare.com
+# ARTEX - Etugen [src: https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/]  (2)
+b19b4c30946b.dnslog.cn
+dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast.pro
 # ARTEX - JFrog [src: https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/]  (2)
 cldbase.us-west-1.rumble.cloud
 vip.aipro.love
