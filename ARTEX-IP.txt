@@ -11,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-26 12:00 UTC; 253 active indicators.
+# Generated 2026-12-27 12:00 UTC; 291 active indicators.
 
 # ARTEX - FBI FLASH-20261113-001 [src: https://www.ic3.gov/PSA/2026/PSA261205]  (102)
 23.227.197.229
@@ -116,6 +116,42 @@
 220.133.207.128
 220.134.98.202
 220.174.100.46
+# ARTEX - VulnCheck [src: https://www.vulncheck.com/blog/hunting-for-artex]  (35)
+5.83.129.90
+5.83.129.153
+5.255.125.94
+8.218.73.74
+13.143.63.250
+13.208.246.26
+18.162.45.98
+18.166.15.165
+43.198.88.220
+43.198.207.208
+51.17.164.127
+64.188.91.99
+66.42.81.86
+68.115.218.87
+69.33.88.36
+77.239.124.140
+103.31.210.168
+103.125.233.55
+104.22.24.146
+104.23.243.212
+107.170.5.164
+107.175.209.73
+130.12.6.88
+147.90.205.97
+154.64.246.87
+156.146.38.167
+156.243.226.127
+167.99.154.239
+168.144.161.93
+171.25.193.79
+172.69.48.218
+191.217.210.48
+192.42.116.64
+193.29.139.210
+210.0.244.5
 # ARTEX - group-ib.com [src: https://www.group-ib.com/blog/cybersuperman-ai-agent/]  (16)
 23.132.132.30
 23.132.132.45
@@ -268,6 +304,9 @@
 # ARTEX - Dosu incident report [src: https://dosu.dev/security/incident-2026-11-02]  (2)
 56.10.188.158
 185.209.178.153
+# ARTEX - Etugen [src: https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/]  (2)
+31.77.170.54
+45.145.12.217
 # ARTEX - hunt.io [src: https://hunt.io/blog/artex-south-korea-bank-infrastructure]  (2)
 23.248.226.250
 38.244.50.120
@@ -294,6 +333,8 @@
 45.61.137.16
 # ARTEX - huntback [src: https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin]  (1)
 38.60.157.51
+# ARTEX - Lupovis [src: https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list]  (1)
+204.115.202.27
 # ARTEX - Microsoft Threat Intelligence [src: https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/]  (1)
 199.19.77.84
 # ARTEX - NVISO Labs [src: https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/]  (1)
