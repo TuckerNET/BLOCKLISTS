@@ -11,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-27 12:00 UTC; 291 active indicators.
+# Generated 2026-12-28 12:00 UTC; 312 active indicators.
 
 # ARTEX - FBI FLASH-20261113-001 [src: https://www.ic3.gov/PSA/2026/PSA261205]  (102)
 23.227.197.229
@@ -116,7 +116,7 @@
 220.133.207.128
 220.134.98.202
 220.174.100.46
-# ARTEX - VulnCheck [src: https://www.vulncheck.com/blog/hunting-for-artex]  (35)
+# ARTEX - VulnCheck [src: https://www.vulncheck.com/blog/hunting-for-artex]  (34)
 5.83.129.90
 5.83.129.153
 5.255.125.94
@@ -148,10 +148,31 @@
 168.144.161.93
 171.25.193.79
 172.69.48.218
-191.217.210.48
 192.42.116.64
 193.29.139.210
 210.0.244.5
+# ARTEX - James Brine [src: https://jamesbrine.com.au/intel/artex/]  (21)
+23.234.104.193
+45.61.188.134
+45.147.9.57
+59.24.42.101
+77.81.65.250
+82.26.177.31
+82.158.193.13
+123.58.219.171
+138.36.94.136
+157.22.17.73
+157.22.17.102
+157.22.17.136
+157.22.75.153
+168.196.236.73
+185.213.154.217
+193.32.127.186
+193.142.39.18
+193.163.92.127
+193.202.15.109
+193.202.15.201
+212.119.47.57
 # ARTEX - group-ib.com [src: https://www.group-ib.com/blog/cybersuperman-ai-agent/]  (16)
 23.132.132.30
 23.132.132.45
@@ -343,5 +364,7 @@
 193.32.148.31
 # ARTEX - ReversingLabs [src: https://www.reversinglabs.com/blog/threat-researchers-notebook-nukerat]  (1)
 151.247.210.210
+# ARTEX - vulncheck.com [src: https://www.vulncheck.com/blog/hunting-for-artex]  (1)
+191.217.210.48
 # ARTEX - Zafran [src: https://www.zafran.io/resources/ai-agents-breached-federal-agencies]  (1)
 138.68.41.165
