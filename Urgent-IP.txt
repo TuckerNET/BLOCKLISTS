@@ -11,6 +11,20 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-29 urgent add — Halo2Shell exploitation (Huntress, Dec 28) - source of exploit attempts [src: https://cybersecuritynews.com/halo2shell-0-day-exploit/]
+103.77.192.145
+69.8.133.250
+213.218.161.200
+# 2026-12-29 urgent add — Rogue ScreenConnect campaign (Unit 42, Dec 28) - Digger malware control server, port 443 [src: https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/]
+145.79.140.47
+51.146.240.110
+62.171.140.208
+192.142.52.64
+# 2026-12-29 urgent add — Government server intrusion in Southeast Asia (Unit 42, Dec 28) - source of an AnyDesk session [src: https://www.tuskira.ai/advisories/papercut-ng-mf-december-2026-attacks]
+58.187.49.229
+# 2026-12-29 urgent add — ToolShell scanning (SANS ISC, Dec 29) - author calls it a scanner, not a confirmed attacker [src: https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/]
+220.235.41.138
+
 # 2026-12-23 urgent add — Demon Cookies Microsoft 365 phishing (ZeroBEC) - control panel and sign-in source [src: https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html]
 94.154.32.198
 94.154.32.108
@@ -847,6 +861,7 @@
 155.94.150.39
 86.106.143.249
 144.126.149.104
+
 
 
 
