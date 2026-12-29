@@ -11,6 +11,30 @@
 #  it was added. Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
 
+# 2026-12-29 urgent add — Rogue ScreenConnect campaign (Unit 42, Dec 28) - ScreenConnect relay [src: https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/]
+442.open-fast-ports.com
+442.fast-ports.com
+442.bot-ports.com
+support.open-port-online.xyz
+open.open-port-online.xyz
+support.open-port-vpn.top
+open2.trusts-vpns.top
+safe.trusts-vpns.top
+update.tap-vpns.top
+enter.open-fast-ports.com
+dl.services-manager.org
+3-shared-ai.theworkpc.com
+downloadputty.net
+downloadputty.io
+download-putty.org
+forticlient.io
+occt.dev
+ventoy.io
+cpuz.online
+pub-6a90252f6d70443d960d6ac029dbd446.r2.dev
+pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev
+files.catbox.moe
+
 # 2026-12-23 urgent add — Demon Cookies Microsoft 365 phishing (ZeroBEC) - fake sign-in page [src: https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html]
 98oiukjq.f1maimigp.com
 av.f1maimigp.com
@@ -813,6 +837,7 @@ newnewnew.gotdns.org
 soxnewwork.homedns.org
 cdn007-digitaldownloads.com
 ns.mo7sen.dev
+
 
 
 
