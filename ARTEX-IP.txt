@@ -11,7 +11,7 @@
 #  last seen (a return re-lists it for 30, then 90, 180 and 365 days).
 #  Lines beginning with '#' are comments and are not enforced.
 # =====================================================================
-# Generated 2026-12-29 12:00 UTC; 313 active indicators.
+# Generated 2026-12-30 12:00 UTC; 315 active indicators.
 
 # ARTEX - FBI FLASH-20261113-001 [src: https://www.ic3.gov/PSA/2026/PSA261205]  (102)
 23.227.197.229
@@ -329,6 +329,9 @@
 # ARTEX - Etugen [src: https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/]  (2)
 31.77.170.54
 45.145.12.217
+# ARTEX - Frappe [src: https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026]  (2)
+8.211.134.28
+8.211.171.15
 # ARTEX - hunt.io [src: https://hunt.io/blog/artex-south-korea-bank-infrastructure]  (2)
 23.248.226.250
 38.244.50.120
